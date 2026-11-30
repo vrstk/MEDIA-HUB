@@ -1,5 +1,8 @@
 # Media Hub
 
+[**by VRSTK**](https://github.com/vrstk) · [vrstk.ru](https://vrstk.ru)
+
+
 Независимое Android-приложение (Kotlin / Jetpack Compose / Material 3).
 
 **Текущий этап: Milestone 1 — подключение облаков (частично).** Это ранний исходный код, а не полностью готовый продукт.
